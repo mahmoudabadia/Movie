@@ -1,17 +1,35 @@
-# movie_app
+# Movie App
 
-A new Flutter project.
+A Flutter movie browsing app with a tabbed home, browse, search and profile experience.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Home, Browse, Search and Profile tabs
+- Localized strings through `flutter_localizations` (ARB files)
+- Named-route navigation and reusable widgets under `lib/ui`
+- Google Fonts typography
 
-A few resources to get you started if this is your first Flutter project:
+## Tech
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+| | |
+| --- | --- |
+| Framework | Flutter |
+| Language | Dart |
+| State management | Provider |
+| Localization | flutter_localizations, intl |
+| Typography | google_fonts |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project structure
+
+- `lib/ui` — screens, tabs and shared widgets
+- `lib/utils` — routes and helpers
+- `lib/l10n` — localization files and generated delegates
+
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
+
+Work in progress.
